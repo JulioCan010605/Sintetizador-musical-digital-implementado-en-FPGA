@@ -132,7 +132,7 @@ implementación VHDL. Para más detalles sobre su contenido y apertura, consulta
 
 El reporte del proyecto se encuentra en:
 
-`Documentacion/Reporte_Final.pdf`
+`Sintetizador_Final_Entrega\Documentacion y Readme`
 
 Este documento describe los fundamentos, requerimientos, arquitectura, máquinas de estados, módulos, implementación física, conexiones, pruebas, resultados y conclusiones del sintetizador.
 
